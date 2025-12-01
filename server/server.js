@@ -1,6 +1,8 @@
 const express = require('express');
 const db = require('./database/database.js');
 const dotenv = require('dotenv');
+import cores from 'cores';
+cores();
 dotenv.config();
 const app = express();
 
